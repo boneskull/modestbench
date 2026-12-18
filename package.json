@@ -124,7 +124,7 @@
     "@boneskull/bargs": "3.6.2",
     "cosmiconfig": "9.0.2",
     "cosmiconfig-typescript-loader": "6.3.0",
-    "glob": "13.0.6",
+    "glob": "14.0.6",
     "minimatch": "10.2.5",
     "tinybench": "6.0.2",
     "zod": "4.4.3"
